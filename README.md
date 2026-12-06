@@ -3,9 +3,28 @@
 An audit-first security check for a Windows PC on a home or small-office network.
 Seven steps, about 45 minutes, no paid tools.
 
+<p align="center">
+  <a href="Home-Network-Security-Roadmap.pdf"><img src="assets/roadmap-overview.png" alt="The four pages of the Home Network Security Roadmap" width="100%"></a>
+</p>
+
 - **`Home-Network-Security-Roadmap.pdf`**: the roadmap for people. Read it, follow it, print the checklist on the last page.
 - **`SKILL.md`**: the same procedure written for an AI assistant.
 - **`scripts/`**: PowerShell scripts that collect the state of the PC. Read them before you run them; they are short.
+
+## A look inside
+
+Every step is tagged CHECK (read-only), CHANGE (reversible) or DECISION, so you always know whether something is about to be modified.
+
+<p align="center">
+  <img src="assets/step-3-read-the-results.png" alt="Step 3: a table of what healthy looks like and when to act" width="49%">
+  <img src="assets/step-4-firewall-rules.png" alt="Step 4: disabling stale inbound firewall rules, with the undo command" width="49%">
+</p>
+
+The last page is a checklist you can print and keep next to the router.
+
+<p align="center">
+  <img src="assets/checklist.png" alt="One-page checklist for the PC, the router, accounts and verification" width="70%">
+</p>
 
 ## Use it without any AI
 

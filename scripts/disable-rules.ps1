@@ -9,7 +9,8 @@ $isAdmin = ([Security.Principal.WindowsPrincipal][Security.Principal.WindowsIden
 if (-not $isAdmin) { Write-Host 'Run this from an administrator PowerShell. Nothing was changed.' -ForegroundColor Yellow; exit 1 }
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path
 $Patterns = @($Patterns | ForEach-Object { $_ -split ',' } | ForEach-Object { $_.Trim() } | Where-Object { $_ })
-$tooBroad = @($Patterns | Where-Object { ($_ -replace '[\*\?\[\]\s]', '').Length -lt 3 })
+# Literal characters = what is left after removing [bracket sets], wildcards and spaces
+$tooBroad = @($Patterns | Where-Object { (($_ -replace '\[[^\]]*\]', '') -replace '[\*\?\[\]\s]', '').Length -lt 3 })
 if ($Patterns.Count -eq 0 -or $tooBroad.Count -gt 0) {
   Write-Host "Refused: pattern too broad ($($tooBroad -join ', ')). Each pattern needs at least 3 literal characters. Nothing was changed." -ForegroundColor Yellow
   exit 1

@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Home Network Security Check: audit-first security check for a Windows PC on a home network" width="100%">
+</p>
+
 # Home Network Security Check
 
 An audit-first security check for a Windows PC on a home or small-office network.

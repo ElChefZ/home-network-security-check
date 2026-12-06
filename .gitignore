@@ -1,0 +1,5 @@
+# Reports generated on your own PC. Never commit them.
+scripts/report.txt
+scripts/disk.txt
+scripts/secrets-report.txt
+scripts/disabled-rules*.txt
